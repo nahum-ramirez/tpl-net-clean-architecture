@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="CleanArchitectureSolution.Application/CleanArchitectureSolution.Application.csproj" />
+  <Project Path="CleanArchitectureSolution.Blazor/CleanArchitectureSolution.Blazor.csproj" />
+  <Project Path="CleanArchitectureSolution.Domain/CleanArchitectureSolution.Domain.csproj" />
+  <Project Path="CleanArchitectureSolution.Infrastructure/CleanArchitectureSolution.Infrastructure.csproj" />
+</Solution>
